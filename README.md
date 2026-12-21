@@ -1,6 +1,6 @@
 # Determining Bubble Wall Velocity from Entropy Production
 
-This repository implements the entropy-production method for bubble wall velocities described in our paper (arXiv:26xx.xxxxx). It combines hydrodynamic matching and microscopic entropy production to search for steady deflagration, hybrid, and detonation solutions. The implementation supports general and template equations of state. If you use this code or build on these calculations, please cite the paper and this repository.
+This repository implements the entropy-production method for bubble wall velocities described in our paper ([arXiv:2612.31337](https://arxiv.org/abs/2612.31337)). It combines hydrodynamic matching and microscopic entropy production to search for steady deflagration, hybrid, and detonation solutions. The implementation supports general and template equations of state. If you use this code or build on these calculations, please cite the paper and this repository.
 
 ## Singlet model examples
 
